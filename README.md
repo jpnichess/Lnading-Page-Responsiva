@@ -4,7 +4,7 @@ Landing page responsiva com tema de restaurante, construída com HTML, CSS e Jav
 
 ## 🌐 Visualize o projeto:
 
-**[Ver Projeto Online](https://larissakich.github.io/landing-page-food-theme/)**
+**[Ver Projeto Online](https://jpnichess.github.io/Landing-Page-Responsiva/)**
 
 ## 🛠️ Tecnologias Utilizadas
 
